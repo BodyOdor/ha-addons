@@ -1,0 +1,31 @@
+name: Phonon TTS relay
+version: "1.0.0"
+slug: phonon_tts
+description: Wyoming TTS relay to Phonon (phonon:40m-multilingual) on an Ollama server, with Piper fallback
+url: https://ollama.com/library/phonon
+arch:
+  - aarch64
+init: false
+startup: services
+boot: auto
+hassio_api: true
+discovery:
+  - wyoming
+ports:
+  10200/tcp: 10210
+ports_description:
+  10200/tcp: Wyoming TTS (host port 10210)
+options:
+  ollama: http://ollama.local:11434
+  model: phonon:40m-multilingual
+  voice: Bryony
+  fallback: tcp://core-piper:10200
+  keepwarm: 240
+  timeout: 5
+schema:
+  ollama: url
+  model: str
+  voice: str
+  fallback: str
+  keepwarm: int
+  timeout: float

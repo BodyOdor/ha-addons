@@ -1,0 +1,620 @@
+[
+{
+"name": "Alba",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Aldo",
+"gender": "male",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Alfie",
+"gender": "male",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Alicia",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Annika",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Anton",
+"gender": "male",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Arnaud",
+"gender": "male",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Augustin",
+"gender": "male",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Azgorath",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Azucena",
+"gender": "female",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Baptiste",
+"gender": "male",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Borja",
+"gender": "male",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Bryony",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Candela",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Captain Silas Blackwater",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Celia",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Clarice",
+"gender": "female",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Coralie",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Danae",
+"gender": "female",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Davi",
+"gender": "male",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "default",
+"gender": "unknown",
+"accent": "unknown",
+"lang": "en_US"
+},
+{
+"name": "Delia",
+"gender": "female",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Débora",
+"gender": "female",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Easton",
+"gender": "male",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Edwin",
+"gender": "male",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Elodie-Rose",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Everly",
+"gender": "female",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Fairy Godmother",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Fennick the Young Elf",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Flávia",
+"gender": "female",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Freya",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Grub the Ogre",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Guillermo",
+"gender": "male",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Hadley",
+"gender": "female",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Harper",
+"gender": "female",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Henrik",
+"gender": "male",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Hugh",
+"gender": "male",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Hélène",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Igor",
+"gender": "male",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Iker",
+"gender": "male",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Imogen",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Isadora",
+"gender": "female",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Izan",
+"gender": "male",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Jette",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Jimena",
+"gender": "female",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Josefine",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Jule",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Jules",
+"gender": "male",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Juniper",
+"gender": "female",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Kauã",
+"gender": "male",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Lalo",
+"gender": "male",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Leon",
+"gender": "male",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Leonel",
+"gender": "male",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Lilou",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Lotta",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Lottie",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Lucien",
+"gender": "male",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Lucía-Sol",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Maeve",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Manuela-Lu",
+"gender": "female",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Marcelo",
+"gender": "male",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Marcos",
+"gender": "male",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Marius",
+"gender": "male",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Master Aldric",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Mats",
+"gender": "male",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Maëlys",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Micah",
+"gender": "male",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Mika",
+"gender": "male",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Miles",
+"gender": "male",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Mirko",
+"gender": "male",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Morwenna of the Deep",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Nele",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Nerea",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Nico",
+"gender": "male",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Ninon",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Noa",
+"gender": "female",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Noémie",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Nuno",
+"gender": "male",
+"accent": "es-es",
+"lang": "es_ES"
+},
+{
+"name": "Old Mortlake",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Orianne",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Otávio",
+"gender": "male",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Pippa",
+"gender": "female",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Preston",
+"gender": "male",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Rafaela",
+"gender": "female",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Rebeca",
+"gender": "female",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Regina",
+"gender": "female",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Russell",
+"gender": "male",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Sir Bramwell",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Solène",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Spencer",
+"gender": "male",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Svea",
+"gender": "female",
+"accent": "de-de",
+"lang": "de_DE"
+},
+{
+"name": "Teddy",
+"gender": "male",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "The Snow Queen",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "The Thing Under the Stairs",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Tiphaine",
+"gender": "female",
+"accent": "fr-fr",
+"lang": "fr_FR"
+},
+{
+"name": "Toby",
+"gender": "male",
+"accent": "en-gb",
+"lang": "en_GB"
+},
+{
+"name": "Trevor",
+"gender": "male",
+"accent": "en-us",
+"lang": "en_US"
+},
+{
+"name": "Ulises",
+"gender": "male",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Vitor",
+"gender": "male",
+"accent": "pt-br",
+"lang": "pt_BR"
+},
+{
+"name": "Vyrmathrax the Ancient",
+"gender": "unknown",
+"accent": "characters",
+"lang": "en_GB"
+},
+{
+"name": "Ximena",
+"gender": "female",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Yael",
+"gender": "male",
+"accent": "es-mx",
+"lang": "es_MX"
+},
+{
+"name": "Zoey",
+"gender": "female",
+"accent": "en-us",
+"lang": "en_US"
+}
+]
