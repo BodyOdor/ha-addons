@@ -1,5 +1,5 @@
 name: Phonon TTS relay
-version: "1.0.0"
+version: "1.0.1"
 slug: phonon_tts
 description: Wyoming TTS relay to Phonon (phonon:40m-multilingual) on an Ollama server, with Piper fallback
 url: https://ollama.com/library/phonon
