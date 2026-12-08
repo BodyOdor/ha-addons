@@ -25,7 +25,7 @@ def info():
     vs = [TtsVoice(name=v["name"], description=f'{v["name"]} ({v["gender"]}, {v["accent"]})',
                    attribution=Attribution(name="Gradium Phonon via Ollama", url="https://ollama.com/library/phonon"),
                    installed=True, version=None, languages=[v["lang"]]) for v in VOICES]
-    return Info(tts=[TtsProgram(name="phonon", description="Phonon 40m multilingual (Ollama on Studio)",
+    return Info(tts=[TtsProgram(name="phonon", description="Phonon 40m multilingual (Ollama)",
                                 attribution=Attribution(name="Gradium", url="https://ollama.com/library/phonon"),
                                 installed=True, version="1.0", voices=vs)])
 

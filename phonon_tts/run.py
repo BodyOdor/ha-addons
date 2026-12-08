@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Add-on entry: read /data/options.json, announce Wyoming discovery to HA, then exec phonon_wyoming.py
-with the same arguments the Mini's phonon-tts container uses."""
+with the options from the add-on configuration."""
 import json, os, socket, sys, urllib.request
 o = json.load(open("/data/options.json"))
 tok = os.environ.get("SUPERVISOR_TOKEN")
